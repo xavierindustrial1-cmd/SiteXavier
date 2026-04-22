@@ -1,0 +1,9 @@
+# Vercel Deployment Exclusions
+xavier_site_antigravity_v2.md
+README.md
+.gemini/
+scratch/
+artifacts/
+*.log
+package-lock.json
+node_modules/

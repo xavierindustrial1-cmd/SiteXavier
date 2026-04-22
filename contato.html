@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contato — Xavier Industrial | Fale com nossa Equipe Técnica</title>
+  <meta name="description" content="Fale com a equipe técnica Xavier Industrial. Descreva sua demanda, envie seu desenho técnico e receba retorno em até 1 dia útil. Matozinhos, MG." />
+  <link rel="stylesheet" href="css/styles.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700;800&family=Open+Sans:wght@400;600&family=Roboto+Mono:wght@400;500&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <!-- HEADER -->
+  <header class="site-header" id="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="logo" aria-label="Xavier Industrial — Página inicial">
+        <img src="img/logo.png" alt="Xavier Industrial" class="logo-img" />
+      </a>
+      <nav class="main-nav" id="main-nav" aria-label="Navegação principal">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="servicos.html">Serviços</a></li>
+          <li><a href="portfolio.html">Portfólio</a></li>
+          <li><a href="capacidade.html">Capacidade</a></li>
+          <li><a href="filial.html">Filial PA</a></li>
+          <li><a href="sobre.html">Sobre</a></li>
+          <li><a href="contato.html" class="nav-cta active">Contato</a></li>
+        </ul>
+      </nav>
+      <button class="hamburger" id="hamburger" aria-label="Abrir menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- PAGE HERO -->
+  <section class="page-hero" style="min-height: 280px;">
+    <div class="page-hero-bg"></div>
+    <div class="page-hero-overlay"></div>
+    <div class="container page-hero-content">
+      <p class="page-hero-eyebrow">Xavier Industrial · Contato</p>
+      <h1 class="page-hero-title">Fale com nossa<br>equipe técnica</h1>
+      <p class="page-hero-subtitle">Descreva sua demanda. Respondemos em até 1 dia útil.</p>
+    </div>
+  </section>
+
+  <!-- CONTATO LAYOUT -->
+  <div style="background: var(--charcoal);">
+    <div class="container contact-layout">
+
+      <!-- COLUNA ESQUERDA — FORMULÁRIO -->
+      <div class="contact-form-card">
+        <div id="form-body">
+          <h2 class="contact-form-title">Descreva sua demanda técnica</h2>
+          <p class="contact-form-subtitle">Preencha os dados abaixo. Quanto mais detalhe, mais objetiva será a resposta da nossa equipe.</p>
+
+          <form id="contact-form" novalidate>
+
+            <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 16px;">
+              <div class="form-group">
+                <label class="form-label" for="field-nome">Nome <span aria-hidden="true">*</span></label>
+                <input class="form-input" type="text" id="field-nome" name="nome" required placeholder="Seu nome completo" autocomplete="name" />
+              </div>
+              <div class="form-group">
+                <label class="form-label" for="field-empresa">Empresa <span aria-hidden="true">*</span></label>
+                <input class="form-input" type="text" id="field-empresa" name="empresa" required placeholder="Razão social ou nome" autocomplete="organization" />
+              </div>
+            </div>
+
+            <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 16px;">
+              <div class="form-group">
+                <label class="form-label" for="field-setor">Setor</label>
+                <select class="form-select" id="field-setor" name="setor">
+                  <option value="" disabled selected>Selecione o setor</option>
+                  <option value="mineracao">Mineração</option>
+                  <option value="cimenteira">Cimenteira</option>
+                  <option value="metalurgia">Metalurgia</option>
+                  <option value="siderurgia">Siderurgia</option>
+                  <option value="papel-celulose">Papel e Celulose</option>
+                  <option value="industria-pesada">Indústria Pesada</option>
+                  <option value="outro">Outro</option>
+                </select>
+              </div>
+              <div class="form-group">
+                <label class="form-label" for="field-servico">Serviço de interesse</label>
+                <select class="form-select" id="field-servico" name="servico">
+                  <option value="" disabled selected>Selecione o serviço</option>
+                  <option value="usinagem">Usinagem Industrial</option>
+                  <option value="fabricacao">Fabricação por Desenho</option>
+                  <option value="cilindros">Recuperação de Cilindros Hidráulicos</option>
+                  <option value="metalizacao">Metalização / Thermal Spray</option>
+                  <option value="reifica">Retífica Cilíndrica</option>
+                  <option value="mancais">Recuperação de Mancais e Buchas</option>
+                  <option value="testes">Testes Hidráulicos em Bancada</option>
+                </select>
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label class="form-label" for="field-demanda">Descreva sua demanda técnica</label>
+              <textarea class="form-textarea" id="field-demanda" name="demanda" placeholder="Descreva o componente, dimensões aproximadas, condição atual e o que precisa ser feito. Quanto mais detalhe, melhor." rows="5"></textarea>
+            </div>
+
+            <div class="form-group">
+              <label class="form-label" for="field-arquivo">Anexar desenho técnico <span style="color: var(--gray); font-weight: 400;">(opcional)</span></label>
+              <label class="form-file-label" for="field-arquivo">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                  <path d="M12 16V8M8 12l4-4 4 4"/>
+                  <path d="M20 16.7A5 5 0 0 0 18 7h-1.26A8 8 0 1 0 4 15.25"/>
+                </svg>
+                <span id="file-label-text">Clique para selecionar ou arraste o arquivo (PDF, DWG, DXF)</span>
+              </label>
+              <input type="file" id="field-arquivo" name="arquivo" accept=".pdf,.dwg,.dxf,.png,.jpg" />
+            </div>
+
+            <button type="submit" class="btn-submit" id="submit-btn">
+              Enviar para equipe técnica
+            </button>
+
+          </form>
+        </div>
+
+        <!-- MENSAGEM DE SUCESSO -->
+        <div class="form-success" id="form-success" role="alert">
+          <div class="form-success-icon">✅</div>
+          <h3>Mensagem enviada</h3>
+          <p>Nossa equipe técnica recebeu sua demanda e entrará em contato em até 1 dia útil.</p>
+          <a href="index.html" class="btn btn-outline" style="margin-top: 24px;">Voltar para o início</a>
+        </div>
+      </div>
+
+      <!-- COLUNA DIREITA — DADOS -->
+      <div class="contact-info">
+        <h2 class="contact-info-title">Informações de contato</h2>
+
+        <div class="contact-item">
+          <span class="contact-item-icon">📍</span>
+          <div class="contact-item-body">
+            <p class="contact-item-label">Matriz</p>
+            <p class="contact-item-value">Distrito Industrial<br>Matozinhos, MG — Brasil</p>
+          </div>
+        </div>
+
+        <div class="contact-item">
+          <span class="contact-item-icon">📍</span>
+          <div class="contact-item-body">
+            <p class="contact-item-label">Filial</p>
+            <p class="contact-item-value">Canaã dos Carajás<br>Pará — Brasil</p>
+          </div>
+        </div>
+
+        <div class="contact-item">
+          <span class="contact-item-icon">📞</span>
+          <div class="contact-item-body">
+            <p class="contact-item-label">Telefone</p>
+            <p class="contact-item-value"><a href="tel:+553131991234">(31) 3199-1234</a></p>
+          </div>
+        </div>
+
+        <div class="contact-item">
+          <span class="contact-item-icon">📱</span>
+          <div class="contact-item-body">
+            <p class="contact-item-label">WhatsApp Business</p>
+            <p class="contact-item-value"><a href="https://wa.me/5531999991234" target="_blank" rel="noopener">(31) 99999-1234</a></p>
+          </div>
+        </div>
+
+        <div class="contact-item">
+          <span class="contact-item-icon">✉️</span>
+          <div class="contact-item-body">
+            <p class="contact-item-label">E-mail</p>
+            <p class="contact-item-value"><a href="mailto:contato@xavierindustrial.com.br">contato@xavierindustrial.com.br</a></p>
+          </div>
+        </div>
+
+        <div class="contact-item">
+          <span class="contact-item-icon">🕐</span>
+          <div class="contact-item-body">
+            <p class="contact-item-label">Horário de Atendimento</p>
+            <p class="contact-item-value">Segunda a Sexta: 07h–18h<br>Sábado: 07h–12h</p>
+          </div>
+        </div>
+
+        <!-- MINI MAPA PLACEHOLDER -->
+        <div class="map-placeholder" style="height: 200px; font-size: 0.72rem; letter-spacing: 0.08em; margin-top: 28px;">
+          GOOGLE MAPS<br>Matozinhos — MG
+        </div>
+
+        <!-- SELOS -->
+        <div class="contact-seals">
+          <span class="contact-seal">ISO 9001:2015</span>
+          <span class="contact-seal">+19 anos de mercado</span>
+          <span class="contact-seal">Matozinhos, MG</span>
+        </div>
+      </div>
+
+    </div>
+  </div>
+
+  <!-- RODAPÉ -->
+  <footer class="site-footer" id="rodape">
+    <div class="footer-top-bar" aria-hidden="true"></div>
+    <div class="container footer-grid">
+      <div class="footer-col footer-col--brand">
+        <a href="index.html" class="logo footer-logo">
+          <img src="img/logo.png" alt="Xavier Industrial" class="logo-img" />
+        </a>
+        <p class="footer-tagline">Força que o mercado reconhece.</p>
+      </div>
+      <div class="footer-col">
+        <h4 class="footer-col-title">Navegação</h4>
+        <ul class="footer-nav">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="sobre.html">Sobre</a></li>
+          <li><a href="filial.html">Filial PA</a></li>
+          <li><a href="servicos.html">Serviços</a></li>
+          <li><a href="portfolio.html">Portfólio</a></li>
+          <li><a href="capacidade.html">Capacidade</a></li>
+          <li><a href="contato.html">Contato</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4 class="footer-col-title">Serviços</h4>
+        <ul class="footer-nav">
+          <li><a href="servicos.html#usinagem">Usinagem Industrial</a></li>
+          <li><a href="servicos.html#cilindros">Cilindros Hidráulicos</a></li>
+          <li><a href="servicos.html#metalizacao">Metalização</a></li>
+          <li><a href="servicos.html#fabricacao">Fabricação por Desenho</a></li>
+          <li><a href="servicos.html#reifica">Retífica Cilíndrica</a></li>
+          <li><a href="servicos.html">Ver todos →</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4 class="footer-col-title">Contato</h4>
+        <address class="footer-contact">
+          <p>📍 Matriz: Matozinhos, MG</p>
+          <p>📍 Filial: Canaã dos Carajás, PA</p>
+          <p>📞 <a href="tel:+553131991234">(31) 3199-1234</a></p>
+          <p>📱 <a href="https://wa.me/5531999991234" target="_blank" rel="noopener">WhatsApp Business</a></p>
+          <p>✉️ <a href="mailto:contato@xavierindustrial.com.br">contato@xavierindustrial.com.br</a></p>
+        </address>
+        <div class="footer-social">
+          <a href="#" aria-label="Instagram" class="social-link">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="5"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg>
+          </a>
+          <a href="#" aria-label="LinkedIn" class="social-link">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="2" width="20" height="20" rx="2"/><path d="M7 10v8M7 7v.5M12 10v8M12 14a3 3 0 0 1 6 0v4"/></svg>
+          </a>
+          <a href="#" aria-label="YouTube" class="social-link">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="5" width="20" height="14" rx="3"/><polygon points="10,9 16,12 10,15" fill="currentColor" stroke="none"/></svg>
+          </a>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <div class="container footer-bottom-inner">
+        <p>Xavier Mecânica Industrial Ltda · CNPJ 14.262.267/0001-61</p>
+        <p>ISO 9001:2015 · +19 anos de mercado · Matozinhos, MG | Canaã dos Carajás, PA</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+  <script>
+    // File input label update
+    const fileInput = document.getElementById('field-arquivo');
+    const fileLabel = document.getElementById('file-label-text');
+    if (fileInput && fileLabel) {
+      fileInput.addEventListener('change', () => {
+        fileLabel.textContent = fileInput.files.length > 0
+          ? fileInput.files[0].name
+          : 'Clique para selecionar ou arraste o arquivo (PDF, DWG, DXF)';
+      });
+    }
+  </script>
+</body>
+</html>

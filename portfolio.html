@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Portfólio — Xavier Industrial | Projetos Executados</title>
+  <meta name="description" content="Registros técnicos de projetos reais: recuperação de cilindros hidráulicos, usinagem de precisão, metalização e fabricação por desenho. Setor industrial pesado." />
+  <link rel="stylesheet" href="css/styles.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700;800&family=Open+Sans:wght@400;600&family=Roboto+Mono:wght@400;500&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <!-- HEADER -->
+  <header class="site-header" id="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="logo" aria-label="Xavier Industrial — Página inicial">
+        <img src="img/logo.png" alt="Xavier Industrial" class="logo-img" />
+      </a>
+      <nav class="main-nav" id="main-nav" aria-label="Navegação principal">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="servicos.html">Serviços</a></li>
+          <li><a href="portfolio.html" class="active">Portfólio</a></li>
+          <li><a href="capacidade.html">Capacidade</a></li>
+          <li><a href="filial.html">Filial PA</a></li>
+          <li><a href="sobre.html">Sobre</a></li>
+          <li><a href="contato.html" class="nav-cta">Contato</a></li>
+        </ul>
+      </nav>
+      <button class="hamburger" id="hamburger" aria-label="Abrir menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- PAGE HERO -->
+  <section class="page-hero">
+    <div class="page-hero-bg"></div>
+    <div class="page-hero-overlay"></div>
+    <div class="container page-hero-content">
+      <p class="page-hero-eyebrow">Xavier Industrial · Portfólio</p>
+      <h1 class="page-hero-title">Projetos Executados</h1>
+      <p class="page-hero-subtitle">Registros técnicos reais. Sem filtro.</p>
+    </div>
+  </section>
+
+  <!-- PORTFOLIO GRID -->
+  <section style="background: var(--charcoal); padding: 80px 0 96px;">
+    <div class="container">
+
+      <!-- FILTROS -->
+      <div class="portfolio-filters" role="group" aria-label="Filtrar projetos por categoria">
+        <button class="filter-btn active" data-filter="todos">Todos</button>
+        <button class="filter-btn" data-filter="usinagem">Usinagem</button>
+        <button class="filter-btn" data-filter="hidraulico">Hidráulico</button>
+        <button class="filter-btn" data-filter="metalizacao">Metalização</button>
+        <button class="filter-btn" data-filter="fabricacao">Fabricação</button>
+      </div>
+
+      <!-- GRID -->
+      <div class="portfolio-full-grid">
+
+        <!-- Projeto 1 -->
+        <article class="portfolio-full-card" data-category="hidraulico">
+          <div class="portfolio-full-img">
+            <div class="portfolio-full-img-inner" style="background-image:url('img/hidraulica1.jpg'); background-size:cover; background-position:center;">
+            </div>
+          </div>
+          <div class="portfolio-full-info">
+            <span class="portfolio-tag">Hidráulico</span>
+            <p class="portfolio-desc" style="margin-top:10px;">Recuperação de cilindro hidráulico — 6.200mm. Mineração. Metalização + teste hidráulico.</p>
+            <p class="portfolio-full-sector">Setor: Mineração</p>
+          </div>
+        </article>
+
+        <!-- Projeto 2 -->
+        <article class="portfolio-full-card" data-category="fabricacao">
+          <div class="portfolio-full-img">
+            <div class="portfolio-full-img-inner" style="background-image:url('img/usinagem.jpg'); background-size:cover; background-position:center;">
+            </div>
+          </div>
+          <div class="portfolio-full-info">
+            <span class="portfolio-tag">Fabricação</span>
+            <p class="portfolio-desc" style="margin-top:10px;">Fabricação de bucha de bronze por desenho — Ø 320mm × 480mm. Cimenteira.</p>
+            <p class="portfolio-full-sector">Setor: Cimenteira</p>
+          </div>
+        </article>
+
+        <!-- Projeto 3 -->
+        <article class="portfolio-full-card" data-category="usinagem">
+          <div class="portfolio-full-img">
+            <div class="portfolio-full-img-inner" style="background-image:url('img/t cnc.jpg'); background-size:cover; background-position:center;">
+            </div>
+          </div>
+          <div class="portfolio-full-info">
+            <span class="portfolio-tag">Usinagem</span>
+            <p class="portfolio-desc" style="margin-top:10px;">Usinagem de eixo em torno ROMI — Ø 280mm, aço 4140. Siderurgia.</p>
+            <p class="portfolio-full-sector">Setor: Siderurgia</p>
+          </div>
+        </article>
+
+        <!-- Projeto 4 -->
+        <article class="portfolio-full-card" data-category="metalizacao">
+          <div class="portfolio-full-img">
+            <div class="portfolio-full-img-inner" style="background-image:url('img/isntrumentação e ferramental.jpg'); background-size:cover; background-position:center;">
+            </div>
+          </div>
+          <div class="portfolio-full-info">
+            <span class="portfolio-tag">Metalização</span>
+            <p class="portfolio-desc" style="margin-top:10px;">Retífica de precisão pós-metalização — Ø 190mm × 1.800mm. Papel e celulose.</p>
+            <p class="portfolio-full-sector">Setor: Papel e Celulose</p>
+          </div>
+        </article>
+
+        <!-- Projeto 5 -->
+        <article class="portfolio-full-card" data-category="hidraulico">
+          <div class="portfolio-full-img">
+            <div class="portfolio-full-img-inner" style="background-image:url('img/bancada de teste.jpg'); background-size:cover; background-position:center;">
+            </div>
+          </div>
+          <div class="portfolio-full-info">
+            <span class="portfolio-tag">Hidráulico</span>
+            <p class="portfolio-desc" style="margin-top:10px;">Recuperação de cilindro — 4.800mm. Troca de vedações + teste hidráulico. Metalurgia.</p>
+            <p class="portfolio-full-sector">Setor: Metalurgia</p>
+          </div>
+        </article>
+
+        <!-- Projeto 6 -->
+        <article class="portfolio-full-card" data-category="usinagem">
+          <div class="portfolio-full-img">
+            <div class="portfolio-full-img-inner" style="background-image:url('img/torno vertical 2500.jpg'); background-size:cover; background-position:center;">
+            </div>
+          </div>
+          <div class="portfolio-full-info">
+            <span class="portfolio-tag">Usinagem</span>
+            <p class="portfolio-desc" style="margin-top:10px;">Recondicionamento de mancal deslizante — aço 1045, Ø 220mm. Indústria pesada.</p>
+            <p class="portfolio-full-sector">Setor: Indústria Pesada</p>
+          </div>
+        </article>
+
+        <!-- Projeto 7 -->
+        <article class="portfolio-full-card" data-category="fabricacao">
+          <div class="portfolio-full-img">
+            <div class="portfolio-full-img-inner" style="background-image:url('img/portal cnc.jpg'); background-size:cover; background-position:center;">
+            </div>
+          </div>
+          <div class="portfolio-full-info">
+            <span class="portfolio-tag">Fabricação</span>
+            <p class="portfolio-desc" style="margin-top:10px;">Fabricação de flange por desenho técnico — Ø 450mm, aço carbono. Cimenteira.</p>
+            <p class="portfolio-full-sector">Setor: Cimenteira</p>
+          </div>
+        </article>
+
+        <!-- Projeto 8 -->
+        <article class="portfolio-full-card" data-category="metalizacao">
+          <div class="portfolio-full-img">
+            <div class="portfolio-full-img-inner" style="background-image:url('img/t2500.jpg'); background-size:cover; background-position:center;">
+            </div>
+          </div>
+          <div class="portfolio-full-info">
+            <span class="portfolio-tag">Metalização</span>
+            <p class="portfolio-desc" style="margin-top:10px;">Metalização de haste hidráulica — 3.200mm, risco profundo. Recuperação dimensional. Mineração.</p>
+            <p class="portfolio-full-sector">Setor: Mineração</p>
+          </div>
+        </article>
+
+        <!-- Projeto 9 -->
+        <article class="portfolio-full-card" data-category="usinagem">
+          <div class="portfolio-full-img">
+            <div class="portfolio-full-img-inner" style="background-image:url('img/DJI_0103.jpg'); background-size:cover; background-position:center;">
+            </div>
+          </div>
+          <div class="portfolio-full-info">
+            <span class="portfolio-tag">Usinagem</span>
+            <p class="portfolio-desc" style="margin-top:10px;">Torneamento de eixo de 2 toneladas — Ø 340mm × 2.800mm. Siderurgia.</p>
+            <p class="portfolio-full-sector">Setor: Siderurgia</p>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="service-cta-block" aria-labelledby="port-cta-title">
+    <div class="container">
+      <p class="service-cta-lead">Seu projeto pode ser o próximo a entrar neste portfólio.</p>
+      <h2 id="port-cta-title" class="cta-title" style="font-size:clamp(1.6rem,3vw,2.4rem); margin-bottom:28px;">Analisar viabilidade do projeto</h2>
+      <a href="contato.html" class="btn btn-primary btn--lg">Fale com nossa equipe técnica</a>
+    </div>
+  </section>
+
+  <!-- RODAPÉ -->
+  <footer class="site-footer" id="rodape">
+    <div class="footer-top-bar" aria-hidden="true"></div>
+    <div class="container footer-grid">
+      <div class="footer-col footer-col--brand">
+        <a href="index.html" class="logo footer-logo">
+          <img src="img/logo.png" alt="Xavier Industrial" class="logo-img" />
+        </a>
+        <p class="footer-tagline">Força que o mercado reconhece.</p>
+      </div>
+      <div class="footer-col">
+        <h4 class="footer-col-title">Navegação</h4>
+        <ul class="footer-nav">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="sobre.html">Sobre</a></li>
+          <li><a href="filial.html">Filial PA</a></li>
+          <li><a href="servicos.html">Serviços</a></li>
+          <li><a href="portfolio.html">Portfólio</a></li>
+          <li><a href="capacidade.html">Capacidade</a></li>
+          <li><a href="contato.html">Contato</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4 class="footer-col-title">Serviços</h4>
+        <ul class="footer-nav">
+          <li><a href="servicos.html#usinagem">Usinagem Industrial</a></li>
+          <li><a href="servicos.html#cilindros">Cilindros Hidráulicos</a></li>
+          <li><a href="servicos.html#metalizacao">Metalização</a></li>
+          <li><a href="servicos.html#fabricacao">Fabricação por Desenho</a></li>
+          <li><a href="servicos.html#reifica">Retífica Cilíndrica</a></li>
+          <li><a href="servicos.html">Ver todos →</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4 class="footer-col-title">Contato</h4>
+        <address class="footer-contact">
+          <p>📍 Matriz: Matozinhos, MG</p>
+          <p>📍 Filial: Canaã dos Carajás, PA</p>
+          <p>📞 <a href="tel:+553131991234">(31) 3199-1234</a></p>
+          <p>📱 <a href="https://wa.me/5531999991234" target="_blank" rel="noopener">WhatsApp Business</a></p>
+          <p>✉️ <a href="mailto:contato@xavierindustrial.com.br">contato@xavierindustrial.com.br</a></p>
+        </address>
+        <div class="footer-social">
+          <a href="#" aria-label="Instagram" class="social-link">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="5"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg>
+          </a>
+          <a href="#" aria-label="LinkedIn" class="social-link">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="2" width="20" height="20" rx="2"/><path d="M7 10v8M7 7v.5M12 10v8M12 14a3 3 0 0 1 6 0v4"/></svg>
+          </a>
+          <a href="#" aria-label="YouTube" class="social-link">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="5" width="20" height="14" rx="3"/><polygon points="10,9 16,12 10,15" fill="currentColor" stroke="none"/></svg>
+          </a>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <div class="container footer-bottom-inner">
+        <p>Xavier Mecânica Industrial Ltda · CNPJ 14.262.267/0001-61</p>
+        <p>ISO 9001:2015 · +19 anos de mercado · Matozinhos, MG | Canaã dos Carajás, PA</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
